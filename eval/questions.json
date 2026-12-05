@@ -1,0 +1,16 @@
+[
+  {"categorie": "simple", "question": "Quelles sont les trois phases de l'évolution menant à l'économie numérique ?", "pages": [1]},
+  {"categorie": "simple", "question": "Où et quand s'est tenu le Sommet mondial de la société de l'information ?", "pages": [1]},
+  {"categorie": "simple", "question": "Combien de transactions en ligne ont été réalisées en 2017 ?", "pages": [1]},
+  {"categorie": "simple", "question": "Comment l'INSEE définit-elle l'économie numérique ?", "pages": [1]},
+  {"categorie": "simple", "question": "Quelle est la définition de l'OCDE ?", "pages": [1]},
+  {"categorie": "simple", "question": "Comment l'ACSEL décrit-elle l'économie numérique ?", "pages": [1]},
+  {"categorie": "simple", "question": "Qu'est-ce que la Nouvelle Économie ?", "pages": [1]},
+  {"categorie": "ambigue", "question": "Quelle est la différence entre les définitions de l'INSEE et de l'OCDE ?", "pages": [1]},
+  {"categorie": "ambigue", "question": "Quel est le lien entre la bulle Internet et l'économie numérique ?", "pages": [1]},
+  {"categorie": "ambigue", "question": "Pourquoi dit-on que l'économie numérique est transversale ?", "pages": [1]},
+  {"categorie": "hors_cours", "question": "Quelle est la capitale du Japon ?", "pages": []},
+  {"categorie": "hors_cours", "question": "Comment faire une pizza ?", "pages": []},
+  {"categorie": "hors_cours", "question": "Qui a gagné la Coupe du monde de football en 2018 ?", "pages": []},
+  {"categorie": "hors_cours", "question": "Quelle est la dérivée de x au carré ?", "pages": []}
+]
